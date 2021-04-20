@@ -1,5 +1,3 @@
-# Examples
-
 ## Client FPS
 Fetches and print information about a client's FPS.
 
@@ -80,4 +78,20 @@ net_StringCmd
 	Name: GetCommand                   Type: function: 0x3a0f4d20
 
 ...
+```
+
+## Setting view angle
+```lua
+require("sourcenet")
+
+local netchan = CNetChan( 1 )
+local buffer = netchan:GetReliableBuffer()
+
+-- Set player view angle to Angle( 0, 0, 0 )
+-- ( buffer:WriteAngle doesn't seem to work properly here, bit sizes maybe wrong )
+buffer:WriteUInt( svc_FixAngle, NET_MESSAGE_BITS )
+buffer:WriteBit( 0 )
+buffer:WriteBitAngle( 0, 16 )
+buffer:WriteBitAngle( 0, 16 )
+buffer:WriteBitAngle( 0, 16 )
 ```
