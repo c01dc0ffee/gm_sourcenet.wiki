@@ -1,0 +1,4 @@
+```lua
+STREAM_FRAG_NORMAL = 0
+STREAM_FRAG_FILE = 1
+```
