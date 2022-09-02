@@ -12,6 +12,13 @@ void SetReliable(bool value)  -- Sets if the net message should be sent reliably
 bool ReadFromBuffer(bf_read buf)  -- Decodes the net message from a byte buffer
 bool WriteToBuffer(bf_write buf)  -- Encodes the net message into a byte buffer
 bool Process()  -- Requests the engine to take action on the net message
+__eq	=	function: 0x405ea198
+__gc	=	function: 0x405ea1d0
+__index	=	function: 0x405ea1f0
+__newindex	=	function: 0x405ea210
+__tostring	=	function: 0x405ea258
+MetaID	=	56
+MetaName	=	INetMessage
 ```
 
 # CNetChan
@@ -109,4 +116,16 @@ __eq	=	function: 0x405e4018
 __index	=	function: 0x405e4820
 __newindex	=	function: 0x405e4038
 __tostring	=	function: 0x405e3fe0
+```
+
+# INetChannelHandler
+
+```lua
+GetTable	=	function: 0x405e88a8
+MetaID	=	52
+MetaName	=	INetChannelHandler
+__eq	=	function: 0x405e8868
+__index	=	function: 0x405e8cf0
+__newindex	=	function: 0x405e8888
+__tostring	=	function: 0x405e8830
 ```
