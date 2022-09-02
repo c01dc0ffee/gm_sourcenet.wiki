@@ -129,3 +129,25 @@ __index	=	function: 0x405e8cf0
 __newindex	=	function: 0x405e8888
 __tostring	=	function: 0x405e8830
 ```
+
+# netadr_t
+
+```lua
+GetIP	=	function: 0x2466bb60
+GetPort	=	function: 0x2466bba0
+GetSteamID	=	function: 0x2466bbe0
+GetTable	=	function: 0x2466b8d0
+GetType	=	function: 0x2466bc20
+IsLocalhost	=	function: 0x2466b910
+IsLoopback	=	function: 0x2466b950
+IsReservedAdr	=	function: 0x2466b970
+IsValid	=	function: 0x2466b9b8
+MetaID	=	51
+MetaName	=	netadr_t
+ToString	=	function: 0x2466b8b0
+__eq	=	function: 0x2466b850
+__gc	=	function: 0x2466b688
+__index	=	function: 0x2466b870
+__newindex	=	function: 0x2466b890
+__tostring	=	function: 0x2466b8f0
+```
