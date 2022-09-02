@@ -130,6 +130,20 @@ __newindex	=	function: 0x405e8888
 __tostring	=	function: 0x405e8830
 ```
 
+# INetworkStringTableContainer
+
+```lua
+FindTable	=	function: 0x2466c228
+GetNumTables	=	function: 0x2466c0f0
+GetTable	=	function: 0x2466c138
+MetaID	=	53
+MetaName	=	INetworkStringTableContainer
+__eq	=	function: 0x2466c090
+__index	=	function: 0x2466c118
+__newindex	=	function: 0x2466c0b0
+__tostring	=	function: 0x2466c058
+```
+
 # netadr_t
 
 ```lua
