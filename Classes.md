@@ -165,3 +165,92 @@ __index	=	function: 0x2466b870
 __newindex	=	function: 0x2466b890
 __tostring	=	function: 0x2466b8f0
 ```
+
+# bf_read
+
+```lua
+GetBasePointer	=	function: 0x42286ea8
+GetNumBitsLeft	=	function: 0x42285c28
+GetNumBitsRead	=	function: 0x42285c68
+GetNumBytesLeft	=	function: 0x42285c48
+GetNumBytesRead	=	function: 0x42285cf8
+GetTable	=	function: 0x42286ce0
+IsOverflowed	=	function: 0x42286bd8
+IsValid	=	function: 0x42286d00
+MetaID	=	45
+MetaName	=	sn_bf_read
+ReadAngle	=	function: 0x42286c80
+ReadBit	=	function: 0x42287858
+ReadBitAngle	=	function: 0x42286c60
+ReadBits	=	function: 0x42286d48
+ReadByte	=	function: 0x42286dc8
+ReadBytes	=	function: 0x42286de8
+ReadChar	=	function: 0x42286e28
+ReadDouble	=	function: 0x42286e88
+ReadFloat	=	function: 0x42286e68
+ReadInt	=	function: 0x422874e8
+ReadLong	=	function: 0x422877f0
+ReadLongLong	=	function: 0x42287810
+ReadNormal	=	function: 0x42286da8
+ReadShort	=	function: 0x42287878
+ReadSignedVarInt32	=	function: 0x42287568
+ReadSignedVarInt64	=	function: 0x422875f8
+ReadString	=	function: 0x42287898
+ReadUInt	=	function: 0x42287508
+ReadVarInt32	=	function: 0x422875b0
+ReadVarInt64	=	function: 0x42287640
+ReadVector	=	function: 0x42286d88
+ReadWord	=	function: 0x42287528
+Seek	=	function: 0x42286bf8
+SeekRelative	=	function: 0x42286c18
+TotalBytesAvailable	=	function: 0x42285808
+__eq	=	function: 0x42285c90
+__gc	=	function: 0x42285c08
+__index	=	function: 0x42286ca0
+__newindex	=	function: 0x42286cc0
+__tostring	=	function: 0x42285cb0
+```
+
+# bf_write
+
+```lua
+GetBasePointer	=	function: 0x42285d58
+GetMaxNumBits	=	function: 0x42285da0
+GetNumBitsLeft	=	function: 0x42285e78
+GetNumBitsWritten	=	function: 0x42285de8
+GetNumBytesLeft	=	function: 0x42285e98
+GetNumBytesWritten	=	function: 0x42285e30
+GetTable	=	function: 0x42285b90
+IsOverflowed	=	function: 0x42285ee0
+IsValid	=	function: 0x42285bb0
+MetaID	=	44
+MetaName	=	sn_bf_write
+Seek	=	function: 0x42285f00
+WriteAngle	=	function: 0x42285f68
+WriteBit	=	function: 0x42285ab0
+WriteBitAngle	=	function: 0x42285f20
+WriteBits	=	function: 0x42285f88
+WriteByte	=	function: 0x42286008
+WriteBytes	=	function: 0x42286028
+WriteChar	=	function: 0x42286068
+WriteDouble	=	function: 0x422859e0
+WriteFloat	=	function: 0x42285988
+WriteInt	=	function: 0x42285b10
+WriteLong	=	function: 0x42285a00
+WriteLongLong	=	function: 0x42285a20
+WriteNormal	=	function: 0x42285fe8
+WriteShort	=	function: 0x42285ad0
+WriteSignedVarInt32	=	function: 0x42286420
+WriteSignedVarInt64	=	function: 0x422864b0
+WriteString	=	function: 0x42285af0
+WriteUInt	=	function: 0x42285b30
+WriteVarInt32	=	function: 0x42286468
+WriteVarInt64	=	function: 0x42285758
+WriteVector	=	function: 0x42285fc8
+WriteWord	=	function: 0x422863e0
+__eq	=	function: 0x42285a48
+__gc	=	function: 0x422859c0
+__index	=	function: 0x42285b50
+__newindex	=	function: 0x42285b70
+__tostring	=	function: 0x42285a68
+```
