@@ -254,3 +254,19 @@ __index	=	function: 0x42285b50
 __newindex	=	function: 0x42285b70
 __tostring	=	function: 0x42285a68
 ```
+
+# UCHARPTR
+
+```lua
+Copy	=	function: 0x13b3bd98
+GetTable	=	function: 0x13b3b2d8
+IsValid	=	function: 0x13b3be40
+MetaID	=	50
+MetaName	=	UCHARPTR
+Size	=	function: 0x13b3bd78
+__eq	=	function: 0x13b3b4b0
+__gc	=	function: 0x13b3b490
+__index	=	function: 0x13b3b298
+__newindex	=	function: 0x13b3b2b8
+__tostring	=	function: 0x13b3b240
+```
